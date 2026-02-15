@@ -1,0 +1,17 @@
+{
+  "name": "di-from-scratch",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Toy project for learning how DI works in Angular",
+  "scripts": {
+    "start": "tsc && node dist/main.js"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "@angular/core": "^21.1.4",
+    "reflect-metadata": "^0.2.2"
+  }
+}
